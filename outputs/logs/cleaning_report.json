@@ -1,0 +1,476 @@
+{
+  "scanned_images": 650,
+  "valid_images": 650,
+  "removed_corrupted": [],
+  "removed_exact_duplicates": [],
+  "flagged_near_duplicates": [
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_048_jpg.rf.4f463bd988e404007218ba5594c2ddf9.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_042_jpg.rf.f44624050ccfccddd46408b4975ee384.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_080_jpg.rf.0adcd5d8ac7c79ff9bf5eb1f01ac61fc.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_042_jpg.rf.f44624050ccfccddd46408b4975ee384.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_090_jpg.rf.36637ed8e1b2b2d0f51c56bcfb0f4984.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_034_jpg.rf.e2453895e1d77019b03f5b0de84cc8b0.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_103_jpg.rf.e9bbaefcb252d05d93ee16186507c4e4.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_090_jpg.rf.1af9609dc08c69857472db0401afe7a1.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_106_jpg.rf.62a7e0cdf77466738c5a72557cc8a071.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_094_jpg.rf.7758f416022e2fd5977e91e20d0333ab.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_157_jpg.rf.d27436b91abcb0f80a0e1e4208fdc456.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_094_jpg.rf.f914ec6117ffc10098f632218a6bf9a9.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_176_jpg.rf.353083f2fbbc4aeb87bbc496a91aff36.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_094_jpg.rf.f914ec6117ffc10098f632218a6bf9a9.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_181_jpg.rf.dc3d2aedfe01fc33ad61b6f9b46590bf.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_094_jpg.rf.f914ec6117ffc10098f632218a6bf9a9.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_19_jpg.rf.e014e627754cd5502a0a0aa2d247eabb.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_16_jpg.rf.57aa61e474a185bead4b17fe6d9198b8.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_22_jpg.rf.3ca043280e1bd6792d6149db06c5d128.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_36_jpg.rf.770f7ece6625bcad6c4b45d5f79d0e04.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_40_jpg.rf.8cce90fd98f4a9fca0f4eb3751fc8494.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_41_jpg.rf.05896570061a48dca9090e751e09f488.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_41_jpg.rf.c11401288df045b06de153f13c9bea6f.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_44_jpg.rf.cc29b1e2c4a330f4f6c0e62c7accc2e3.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_46_jpg.rf.a32bf6b8a66ba3ca2c8c15896178b98f.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_51_jpg.rf.800038d84b1fbd860d9552860ca8d959.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_62_jpg.rf.d8e0203d2e5fe5927051dcb7c4f8abfe.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_07_jpg.rf.3b52953c8cfb11257d901280c9818082.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_89_jpg.rf.ed0fedc0d9f05c1626fa7b33f2a36e9c.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\frame_023_jpg.rf.9c89d4e42fd203a232256bf2d43d62d3.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\H_00027_png_jpg.rf.9b71e8d301b5ccba2e448fac18cdaa82.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\280eed04632df1e0_jpg.rf.3f6380a2d641f2bd8a77e7821e0ca89f.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1048_jpg.rf.6e52b968c352a9fb0945c67cab2cfade.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1044_jpg.rf.35d645d1585e0dbf41f659a3588f54b6.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1051_jpg.rf.ff48c8c287f2b82c90a4b082f7785b13.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1044_jpg.rf.35d645d1585e0dbf41f659a3588f54b6.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1059_jpg.rf.7a2a8457bd1914fb8891d92bb0ecfd41.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1044_jpg.rf.35d645d1585e0dbf41f659a3588f54b6.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1063_jpg.rf.0175017d1702a22c166bfc69334ebd5f.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1044_jpg.rf.35d645d1585e0dbf41f659a3588f54b6.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1075_jpg.rf.03e73633d6b82eb2c896b06ee164275e.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1044_jpg.rf.35d645d1585e0dbf41f659a3588f54b6.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.b4aa010d9c29ae7e5cfc9312b67028ce.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1164_jpg.rf.09737ef055300044edf24d094fc02666.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1149_jpg.rf.627359c77c372284d5cf3fa6cd769f76.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1165_jpg.rf.802259583e6aa93e9cbddd011f857dc7.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1149_jpg.rf.627359c77c372284d5cf3fa6cd769f76.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1174_jpg.rf.3ff9c672d3221466abf2f73dfd50822a.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1149_jpg.rf.627359c77c372284d5cf3fa6cd769f76.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_117_jpg.rf.1a8c5a0fb16b2792442780a0555aa6e1.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1180_jpg.rf.5b354b4349bf8bbb6e66f213c503c26e.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1180_jpg.rf.0b62e03f368b5c379fc8d54bb6f5c7ba.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1199_jpg.rf.a1390ecc70c73b2d94cdb5eac2e919ee.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1180_jpg.rf.0b62e03f368b5c379fc8d54bb6f5c7ba.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_126_jpg.rf.0f5cebece910cb30c46cfa5341da23da.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1300_jpg.rf.77727c2d79f09b6dcd4fcb70c8b7984e.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1290_jpg.rf.8b869cfe983fddfdd61e72cbfbeeaa0a.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1350_jpg.rf.f86b7c0a8d80c8293323c56f898f3b7a.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1347_jpg.rf.3dfb39e23f96bfb3d4a6a065eabd8faa.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_136_jpg.rf.24a4f4ee868b2a36dd30f3451b7d3923.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1391_jpg.rf.79971aaafb3dd91174aad082c9b16414.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1375_jpg.rf.8f338e12b6d94169f6e82e7a31d5559f.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1645_jpg.rf.e6c96c0250428ed7a1cc5f5af9bf16dd.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1644_jpg.rf.091fd31b1fa71552629037eb56c16968.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1696_jpg.rf.76ada4664f1b96b626240168a3257426.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1693_jpg.rf.e6e4648373a05ba5578d0b8e59dcca2b.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1700_jpg.rf.24fc49d65c01f13ff55c8121a8b14606.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1693_jpg.rf.e6e4648373a05ba5578d0b8e59dcca2b.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1706_jpg.rf.ae718c932a7397db4124c3343d74e878.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1706_jpg.rf.9149c9b0445da78e421bc1bd62c5f5e5.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1784_jpg.rf.a06d37d8c2c5cfc74315f13bcc81355f.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1777_jpg.rf.367e89437500cb5468cccff691a83928.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1911_jpg.rf.7d47bec27d8705c31de5527ed4c8fbc6.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1910_jpg.rf.8b4d19952227ccdbbc3d519d20d013c4.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_192_jpg.rf.fe967cfa4efbabe4147baa1fcd2cac20.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\-R-262479_png.rf.d1800388bbddb318e233214419dd81b2.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1965_jpg.rf.3f040a0658288d5a9ff03c83286da4fa.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1990_jpg.rf.e016748de754ed0034318ede017edefb.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1991_jpg.rf.b00e70f5ebd1e6da7c3a1cd2a17ed596.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1993_jpg.rf.0f178164b6faf7292bf18789799156b7.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2010_jpg.rf.3a42fbf1e061275e609c5581d9e8768f.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2018_jpg.rf.8dc9c6a57ae27c24d32dee8e854e0af7.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2030_jpg.rf.e84629b071c65bbc6f181ec6e0704b10.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1941_jpg.rf.349442f55a09dd7aca01b847d40f7932.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2037_jpg.rf.0d6930eee96426d92ea975127d35bd0c.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1967_jpg.rf.111576936609109d887904f009553b60.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2039_jpg.rf.ec1125071ef5d9e44a2c36a4ea4d5490.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1967_jpg.rf.111576936609109d887904f009553b60.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2041_jpg.rf.dcc7c71ff485e1646e507f7ad094d921.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1967_jpg.rf.111576936609109d887904f009553b60.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2053_jpg.rf.d7c78948f39f5d637812680e12319d46.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1967_jpg.rf.111576936609109d887904f009553b60.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2069_jpg.rf.d81ea03d74e2a48e1a914365f8bd7f94.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_1967_jpg.rf.111576936609109d887904f009553b60.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2072_jpg.rf.2e34dcd7fb3e462a7bf9501a513c53d2.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2071_jpg.rf.5f7becb6d0e7e5201f1a5217773c2439.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2093_jpg.rf.8f368e91603969a21d970e8e75ec75bc.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2071_jpg.rf.5f7becb6d0e7e5201f1a5217773c2439.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2114_jpg.rf.a8393d96b96421f2cd777a5e8f00c174.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_2071_jpg.rf.5f7becb6d0e7e5201f1a5217773c2439.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_257_jpg.rf.884b10377206def7d37d08f29b9f9733.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_246_jpg.rf.3b09708c071e73982a6bf453370664eb.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_42_jpg.rf.ff6871f87e36ee9d58a6cacf18d8390a.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_436_jpg.rf.7338f1c2e1324262d85523541fc0f7a3.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_430_jpg.rf.209fd01ec5527307f34634c2abe776af.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_505_jpg.rf.118ad46448c10900d50479629ffde0d3.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_497_jpg.rf.91453844a8bbeec7dd1e1bac81d5e3fb.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_525_jpg.rf.8b58d98e1570ddf6315169b5c0b20317.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_507_jpg.rf.9fc28837beaf1bad982acd540cd79f58.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_527_jpg.rf.ac3d44332751764ccb936444d30626c8.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_507_jpg.rf.9fc28837beaf1bad982acd540cd79f58.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_52_jpg.rf.7ddc70fcaff9187fd7f992b898816183.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_105_jpg.rf.f630e2d846f05d31940046ec2125421a.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_530_jpg.rf.a39279b14983f01acc97357bcf25e0c5.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_507_jpg.rf.9fc28837beaf1bad982acd540cd79f58.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\IMG_5418-1-_jpeg_jpg.rf.de13f8f94c035e65b7fb5da1ba752bf0.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\IMG_5417-1-_jpeg_jpg.rf.fdb06d0ff127ae87b5c88cae3eac9faf.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_563_jpg.rf.9e06ba981c0c42bc37ba6c8e287483be.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_519_jpg.rf.7861aaef5e333a5197bf07a6f6203876.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\IMG_5710_jpeg_jpg.rf.1225bbba5ca04629dd25fcbfb665d789.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\IMG_5708_jpeg_jpg.rf.5d9ecde65399e3eb977dbfb38e63f2d4.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_571_jpg.rf.07d736e24f2fc4da2b02592f2b7e96d1.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_507_jpg.rf.9fc28837beaf1bad982acd540cd79f58.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_573_jpg.rf.09f7e7be918ae4454b78ab8913353742.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_557_jpg.rf.c80600964699af03d5682fa9c468f4cc.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_573_jpg.rf.8a811acaff244d9f62ed4d09da9fdb0e.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_557_jpg.rf.c80600964699af03d5682fa9c468f4cc.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_580_jpg.rf.f66e8206f49434b7edfe1352e916e63c.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_519_jpg.rf.7861aaef5e333a5197bf07a6f6203876.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_66_jpg.rf.081587ba66a4ade50087ac732215da59.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_109_jpg.rf.8a5fd0305c7afaf71e64acda478bc938.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_83_jpg.rf.ff9b9dd42d54c7fc656b2bb945f26eb0.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\Img_105_jpg.rf.f630e2d846f05d31940046ec2125421a.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\M_08792_png_jpg.rf.0adc738f67e9b9f597f3fd119fa4f62b.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\M_00949_png_jpg.rf.73818940af8068ced34b66913e95620c.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\MirrorWEBFire1588_jpg.rf.4f9634b2b0334931701cd6c582325b91.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\MirrorWEBFire1417_jpg.rf.bfe00450e8ba08212b5e5ae4eb1acc2d.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\WEBFire098_jpg.rf.eb9cb841d284ddc7844ec5f7db3abe43.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\MirrorWEBFire1417_jpg.rf.bfe00450e8ba08212b5e5ae4eb1acc2d.jpg"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\WEBFire1469_jpg.rf.18526b430d16a36231b85fee9bca97ad.jpg",
+      "near_duplicate_of": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\images\\new_fire_fire-623_png_jpg.rf.e77ced3fecac0b2f3b322188d807335f.jpg"
+    }
+  ],
+  "fixed_or_removed_labels": [
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_00027_png_jpg.rf.9b71e8d301b5ccba2e448fac18cdaa82.txt",
+      "raw": "1 0.9679720484375001 1 0.9253720796874999 0.1886299953125 0.051449296874999995 0.1429133609375 0.09606879375 0.9927478187500001 0.2347020734375 1 0.9679720484375001 1",
+      "reason": "Expected 5 fields, got 13: '1 0.9679720484375001 1 0.9253720796874999 0.1886299953125 0.051449296874999995 0.1429133609375 0.09606879375 0.9927478187500001 0.2347020734375 1 0.9679720484375001 1'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_00498_png_jpg.rf.c3bf5818fcde6de5dd4ba5fd5d113336.txt",
+      "raw": "1 0.5986808828125 0 0 0.37856325625 0 0.5375961171875 0.2677004765625 0.9960713515625 0.5451785250000001 0.9928426015625 0.947551640625 0.7384104296875 0.9753932265625 0.3402571984375 0.776719434375 0 0.5986808828125 0",
+      "reason": "Expected 5 fields, got 19: '1 0.5986808828125 0 0 0.37856325625 0 0.5375961171875 0.2677004765625 0.9960713515625 0.5451785250000001 0.9928426015625 0.947551640625 0.7384104296875 0.9753932265625 0.3402571984375 0.776719434375 0 0.5986808828125 0'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_01172_png_jpg.rf.53c7ce1104c5c46d17aec28dc805a728.txt",
+      "raw": "1 0.84375 0.0453125 0.0359375 0.0453125 0.0359375 0.8578125 0.84375 0.8578125 0.84375 0.0453125",
+      "reason": "Expected 5 fields, got 11: '1 0.84375 0.0453125 0.0359375 0.0453125 0.0359375 0.8578125 0.84375 0.8578125 0.84375 0.0453125'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_01615_png_jpg.rf.e1b4d735e64b8a8ff13426b074716c45.txt",
+      "raw": "1 0.9546875 0.0484375 0.0984375 0.0484375 0.0984375 0.8796875 0.9546875 0.8796875 0.9546875 0.0484375",
+      "reason": "Expected 5 fields, got 11: '1 0.9546875 0.0484375 0.0984375 0.0484375 0.0984375 0.8796875 0.9546875 0.8796875 0.9546875 0.0484375'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_01812_png_jpg.rf.9cda655e3c7f421fcd7251ef64e5e98d.txt",
+      "raw": "1 0.430883509375 0 0 0.4081876515625 0 0.6782442765625001 0.290721396875 0.9878138812499999 0.5645488671875001 0.9782516156250001 0.9629726703125 0.6008139265625 0.9706476046875 0.469040403125 0.5301648218749999 0 0.430883509375 0",
+      "reason": "Expected 5 fields, got 19: '1 0.430883509375 0 0 0.4081876515625 0 0.6782442765625001 0.290721396875 0.9878138812499999 0.5645488671875001 0.9782516156250001 0.9629726703125 0.6008139265625 0.9706476046875 0.469040403125 0.5301648218749999 0 0.430883509375 0'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_02417_png_jpg.rf.2292196899581ede22f5e825b4bf2107.txt",
+      "raw": "1 1 0.24906305781250002 0.3022803609375 0.007035653125000001 0.13672873593749998 0.003182396875 0.0048965421875 0.42080778125 0.0100450703125 0.8632712640625 0.40420838750000004 1 0.82082659375 1 1 0.43240447968750007 1 0.24906305781250002",
+      "reason": "Expected 5 fields, got 19: '1 1 0.24906305781250002 0.3022803609375 0.007035653125000001 0.13672873593749998 0.003182396875 0.0048965421875 0.42080778125 0.0100450703125 0.8632712640625 0.40420838750000004 1 0.82082659375 1 1 0.43240447968750007 1 0.24906305781250002'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_02690_png_jpg.rf.c25e242c4738665120fc8f35f6a69b72.txt",
+      "raw": "1 0.1282895640625 0 0.038212534375 0.7291385781249999 0.045669878125 0.8714331953125001 0.7815463578124999 0.9872728390625 0.92550016875 0.9847601156250001 1 0.3817129078125 1 0.0952415265625 0.394973959375 0 0.1282895640625 0",
+      "reason": "Expected 5 fields, got 19: '1 0.1282895640625 0 0.038212534375 0.7291385781249999 0.045669878125 0.8714331953125001 0.7815463578124999 0.9872728390625 0.92550016875 0.9847601156250001 1 0.3817129078125 1 0.0952415265625 0.394973959375 0 0.1282895640625 0'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_04892_png_jpg.rf.aa423f586563f9629c43418255967a3e.txt",
+      "raw": "1 0 0.8037352890625 0.697892265625 0.9488888578125 0.898686496875 0.13767683125000002 0.27524860625 0.0080089171875 0.080450184375 0.0023408609375 0 0.327360940625 0 0.8037352890625",
+      "reason": "Expected 5 fields, got 15: '1 0 0.8037352890625 0.697892265625 0.9488888578125 0.898686496875 0.13767683125000002 0.27524860625 0.0080089171875 0.080450184375 0.0023408609375 0 0.327360940625 0 0.8037352890625'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_05016_png_jpg.rf.2dd98a1f6d6838af53baa8dedb4002f8.txt",
+      "raw": "1 0.95625 0.040625 0.0890625 0.040625 0.0890625 0.928125 0.95625 0.928125 0.95625 0.040625",
+      "reason": "Expected 5 fields, got 11: '1 0.95625 0.040625 0.0890625 0.040625 0.0890625 0.928125 0.95625 0.928125 0.95625 0.040625'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_06075_png_jpg.rf.2c7551911b56d756bd5d096a6e919217.txt",
+      "raw": "1 0.0095678984375 0.548144525 0.10528687343750001 0.9979556921875 0.565599590625 0.9872417953125 0.996909125 0.893045271875 0.8130699234375 0.0291316484375 0.00359431875 0.20591834375 0.0095678984375 0.548144525",
+      "reason": "Expected 5 fields, got 15: '1 0.0095678984375 0.548144525 0.10528687343750001 0.9979556921875 0.565599590625 0.9872417953125 0.996909125 0.893045271875 0.8130699234375 0.0291316484375 0.00359431875 0.20591834375 0.0095678984375 0.548144525'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_06204_png_jpg.rf.f6b822122c4622bdbffa7bc510610ee0.txt",
+      "raw": "1 0.1743336828125 0 0 0.3694441375 0 0.83524503125 0.364624690625 0.9954186328124999 0.650043434375 0.9920974859375 0.991872103125 0.267701625 0.9946170375 0.1733643734375 0.599964421875 0 0.1743336828125 0",
+      "reason": "Expected 5 fields, got 19: '1 0.1743336828125 0 0 0.3694441375 0 0.83524503125 0.364624690625 0.9954186328124999 0.650043434375 0.9920974859375 0.991872103125 0.267701625 0.9946170375 0.1733643734375 0.599964421875 0 0.1743336828125 0'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_06234_png_jpg.rf.ad6398d31aaaec1d03986aadcc4777ea.txt",
+      "raw": "1 1 0.26825066875000003 0.652865340625 0.0266022234375 0.30686055 0.012503609374999999 0.018537362499999998 0.45493947500000004 0.025977506249999997 0.6375336578125 0.5466704124999999 1 0.8269378015625 1 1 0.73443369375 1 0.26825066875000003",
+      "reason": "Expected 5 fields, got 19: '1 1 0.26825066875000003 0.652865340625 0.0266022234375 0.30686055 0.012503609374999999 0.018537362499999998 0.45493947500000004 0.025977506249999997 0.6375336578125 0.5466704124999999 1 0.8269378015625 1 1 0.73443369375 1 0.26825066875000003'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_07175_png_jpg.rf.8a40fdf0385ff883f92fb6f3e682d3aa.txt",
+      "raw": "1 0.9061413109374999 0.9785030562499999 0.9357185953125 0.130918125 0.092555659375 0.135826990625 0.0627176734375 0.9908827484374999 0.4781814984375 0.9884639312499999 0.9061413109374999 0.9785030562499999",
+      "reason": "Expected 5 fields, got 13: '1 0.9061413109374999 0.9785030562499999 0.9357185953125 0.130918125 0.092555659375 0.135826990625 0.0627176734375 0.9908827484374999 0.4781814984375 0.9884639312499999 0.9061413109374999 0.9785030562499999'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_07469_png_jpg.rf.7541576d104ce20fd92b5a5ee7be36a3.txt",
+      "raw": "1 1 0.45737501875 0.44308739218750004 0.0201801359375 0.0034480453124999997 0.5926686203125 0.004359246875 0.7492908046875 0.3237205125 1 0.768981325 1 1 0.69917266875 1 0.45737501875",
+      "reason": "Expected 5 fields, got 17: '1 1 0.45737501875 0.44308739218750004 0.0201801359375 0.0034480453124999997 0.5926686203125 0.004359246875 0.7492908046875 0.3237205125 1 0.768981325 1 1 0.69917266875 1 0.45737501875'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_08891_png_jpg.rf.cdfdf6ce3f963d06e4f7c46d125480a5.txt",
+      "raw": "1 0.8125 0.134375 0.0046875 0.134375 0.0046875 0.959375 0.8125 0.959375 0.8125 0.134375",
+      "reason": "Expected 5 fields, got 11: '1 0.8125 0.134375 0.0046875 0.134375 0.0046875 0.959375 0.8125 0.959375 0.8125 0.134375'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\H_09687_png_jpg.rf.abfcb861b83e820b6f35c428ceba6696.txt",
+      "raw": "1 0.9564953140625001 0.0842408578125 0.1340012390625 0.06986957656250001 0.14373651875 0.9073679265625 0.96623059375 0.9217392078125 0.9564953140625001 0.0842408578125",
+      "reason": "Expected 5 fields, got 11: '1 0.9564953140625001 0.0842408578125 0.1340012390625 0.06986957656250001 0.14373651875 0.9073679265625 0.96623059375 0.9217392078125 0.9564953140625001 0.0842408578125'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_06811_png_jpg.rf.4129de900ed3b1059db801e1a5fb4212.txt",
+      "raw": "1 0.7075734515625001 1 0.985501621875 0.8747131515625 0.6790310609375 0.2807248296875 0.098107978125 0.5425983265625 0.33410613125 1 0.7075734515625001 1",
+      "reason": "Expected 5 fields, got 13: '1 0.7075734515625001 1 0.985501621875 0.8747131515625 0.6790310609375 0.2807248296875 0.098107978125 0.5425983265625 0.33410613125 1 0.7075734515625001 1'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_06875_png_jpg.rf.1705ab3f1629add41a3386a346ecdd4d.txt",
+      "raw": "1 0 0.583274346875 0.255874784375 0.940892840625 0.8547397703125 0.5045812046875 0.5081611828125 0.020192275000000003 0 0.390420359375 0 0.583274346875",
+      "reason": "Expected 5 fields, got 13: '1 0 0.583274346875 0.255874784375 0.940892840625 0.8547397703125 0.5045812046875 0.5081611828125 0.020192275000000003 0 0.390420359375 0 0.583274346875'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_06875_png_jpg.rf.fa4051706a73db533a2532c21ebb7ff2.txt",
+      "raw": "1 0.853125 0.20625 0.2046875 0.20625 0.2046875 0.7421875 0.853125 0.7421875 0.853125 0.20625",
+      "reason": "Expected 5 fields, got 11: '1 0.853125 0.20625 0.2046875 0.20625 0.2046875 0.7421875 0.853125 0.7421875 0.853125 0.20625'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_06909_png_jpg.rf.f0285a93f017c46124602c596d246eb2.txt",
+      "raw": "1 0 0.4944734765625 0.378871140625 0.8405281046875 0.8175439859375 0.368544409375 0.4235697140625 0.008694832812500001 0 0.464428534375 0 0.4944734765625",
+      "reason": "Expected 5 fields, got 13: '1 0 0.4944734765625 0.378871140625 0.8405281046875 0.8175439859375 0.368544409375 0.4235697140625 0.008694832812500001 0 0.464428534375 0 0.4944734765625'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_08248_png_jpg.rf.c6959994a5c1c0868d8e95ecb8a51597.txt",
+      "raw": "1 0 0.55374335 0.286640940625 0.9511966484375 0.7878050187500001 0.5716331296875 0.4497655796875 0.1029112203125 0 0.44354737968749997 0 0.55374335",
+      "reason": "Expected 5 fields, got 13: '1 0 0.55374335 0.286640940625 0.9511966484375 0.7878050187500001 0.5716331296875 0.4497655796875 0.1029112203125 0 0.44354737968749997 0 0.55374335'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_08975_png_jpg.rf.778530972a672b0915a97ca965aadded.txt",
+      "raw": "1 0 0.67834975 0.46981513125 0.9286675843750001 0.7508931421875 0.38356308906250003 0.160377071875 0.068935709375 0 0.37996061875 0 0.67834975",
+      "reason": "Expected 5 fields, got 13: '1 0 0.67834975 0.46981513125 0.9286675843750001 0.7508931421875 0.38356308906250003 0.160377071875 0.068935709375 0 0.37996061875 0 0.67834975'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_09691_png_jpg.rf.958cba7270dc8fe26add8a92ec8b2e0d.txt",
+      "raw": "1 0.632505715625 1 0.7261398171875 0.4079685796875 0.153807096875 0.32401379218750004 0.05746200312500001 0.933186321875 0.5129411328125 1 0.632505715625 1",
+      "reason": "Expected 5 fields, got 13: '1 0.632505715625 1 0.7261398171875 0.4079685796875 0.153807096875 0.32401379218750004 0.05746200312500001 0.933186321875 0.5129411328125 1 0.632505715625 1'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_09742_png_jpg.rf.5d7929f2d684366a96b380467f9bcd6a.txt",
+      "raw": "1 0 0.8765033859375 0.6257394484375001 0.9276236890625 0.6779282671875 0.36812590312500004 0.015533909374999998 0.3140110453125 0 0.48054457656249994 0 0.8765033859375",
+      "reason": "Expected 5 fields, got 13: '1 0 0.8765033859375 0.6257394484375001 0.9276236890625 0.6779282671875 0.36812590312500004 0.015533909374999998 0.3140110453125 0 0.48054457656249994 0 0.8765033859375'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_09836_png_jpg.rf.22108611c546e6f06a3a0e04ed7f8b9a.txt",
+      "raw": "1 1 0.214351634375 0.35043208593749997 0.27112939687500004 0.37315949531250003 0.9213610015624999 1 0.86656980625 1 0.214351634375",
+      "reason": "Expected 5 fields, got 11: '1 1 0.214351634375 0.35043208593749997 0.27112939687500004 0.37315949531250003 0.9213610015624999 1 0.86656980625 1 0.214351634375'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_10280_png_jpg.rf.595079759fc54e66a31f0e5807bfe5f7.txt",
+      "raw": "1 0.9015625 0.4421875 0.321875 0.4421875 0.321875 0.9859375 0.9015625 0.9859375 0.9015625 0.4421875",
+      "reason": "Expected 5 fields, got 11: '1 0.9015625 0.4421875 0.321875 0.4421875 0.321875 0.9859375 0.9015625 0.9859375 0.9015625 0.4421875'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_10610_png_jpg.rf.ae7801ba7eb05a273479c2b649abc979.txt",
+      "raw": "1 0 0.7695192843750001 0.259771515625 0.9907467125 0.29981778281250004 0.9895814843749999 0.7072873515625 0.524410346875 0.2850268671875 0.16480355625 0 0.4901929375 0 0.7695192843750001",
+      "reason": "Expected 5 fields, got 15: '1 0 0.7695192843750001 0.259771515625 0.9907467125 0.29981778281250004 0.9895814843749999 0.7072873515625 0.524410346875 0.2850268671875 0.16480355625 0 0.4901929375 0 0.7695192843750001'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_14533_png_jpg.rf.2027114615890d5023820e2c5977b1ff.txt",
+      "raw": "1 0.041443490625 0.592669521875 0.176664003125 0.8979793828125 0.7696415703125 0.7031260203125 0.5158779124999999 0.130161571875 0.020484953125 0.29294847968750004 0.041443490625 0.592669521875",
+      "reason": "Expected 5 fields, got 13: '1 0.041443490625 0.592669521875 0.176664003125 0.8979793828125 0.7696415703125 0.7031260203125 0.5158779124999999 0.130161571875 0.020484953125 0.29294847968750004 0.041443490625 0.592669521875'"
+    },
+    {
+      "file": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\dataset_raw\\labels\\M_14989_png_jpg.rf.245112045ccf8dcb51b0c13a680c5c82.txt",
+      "raw": "1 0.8578125 0.053125 0.240625 0.053125 0.240625 0.6703125 0.8578125 0.6703125 0.8578125 0.053125",
+      "reason": "Expected 5 fields, got 11: '1 0.8578125 0.053125 0.240625 0.053125 0.240625 0.6703125 0.8578125 0.6703125 0.8578125 0.053125'"
+    }
+  ],
+  "created_empty_labels": 0
+}

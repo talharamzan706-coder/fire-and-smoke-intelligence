@@ -1,0 +1,14 @@
+{
+  "source_name": "Jimei Fire & Smoke YOLO Dataset (Roboflow / Hugging Face)",
+  "repo_id": "betasecond/jimei-fire-smoke-yolo-dataset",
+  "source_url": "https://huggingface.co/datasets/betasecond/jimei-fire-smoke-yolo-dataset",
+  "revision_sha": "90f21c5a71331900b8f01968bce77dd724099492",
+  "accessed_utc": "2026-12-08 01:53:57 UTC",
+  "total_upstream_images": 10463,
+  "downloaded_sample_images": 650,
+  "seed": 42,
+  "classes": {
+    "0": "fire",
+    "1": "smoke"
+  }
+}

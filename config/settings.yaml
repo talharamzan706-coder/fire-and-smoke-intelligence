@@ -1,0 +1,35 @@
+project:
+  name: "Fire & Smoke Detection System"
+  version: "1.0.0"
+
+model:
+  path: "models/best.pt"
+  fallback_path: "models/yolo11n_fire_smoke.pt"
+  architecture: "YOLO11n"
+  confidence_threshold: 0.35
+  iou_threshold: 0.45
+  image_size: 320
+
+classes:
+  0: "fire"
+  1: "smoke"
+
+inference:
+  device: "auto"
+  video_frame_stride: 2
+  max_video_frames: 600
+  max_upload_mb: 200
+
+alerts:
+  enabled: true
+  consecutive_frames: 3
+  cooldown_seconds: 5
+
+paths:
+  dataset_dir: "dataset"
+  outputs_dir: "outputs"
+  logs_dir: "outputs/logs"
+  charts_dir: "outputs/charts"
+  predictions_dir: "outputs/predictions"
+  event_log_csv: "outputs/logs/events.csv"
+  metrics_json: "outputs/metrics_summary.json"

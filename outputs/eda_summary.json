@@ -1,0 +1,17 @@
+{
+  "total_images": 650,
+  "splits": {
+    "train": 455,
+    "val": 130,
+    "test": 65
+  },
+  "negative_images": 30,
+  "total_annotations": 1035,
+  "class_counts": {
+    "fire": 785,
+    "smoke": 250
+  },
+  "avg_objects_per_image": 1.592,
+  "image_width_mean": 640.0,
+  "image_height_mean": 640.0
+}

@@ -1,0 +1,68 @@
+{
+  "experiments": [
+    {
+      "model_label": "YOLO11n",
+      "weights_path": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\runs\\fire_smoke\\yolo11n_fire_smoke\\weights\\best.pt",
+      "imgsz": 320,
+      "precision": 0.36,
+      "recall": 0.3439,
+      "f1": 0.3518,
+      "map50": 0.2592,
+      "map50_95": 0.1342,
+      "per_class": {
+        "fire": {
+          "precision": 0.3616,
+          "recall": 0.506,
+          "f1": 0.4218,
+          "map50": 0.4139,
+          "map50_95": 0.1958
+        },
+        "smoke": {
+          "precision": 0.3584,
+          "recall": 0.1818,
+          "f1": 0.2412,
+          "map50": 0.1045,
+          "map50_95": 0.0725
+        }
+      },
+      "avg_inference_ms": 56.9,
+      "fps": 17.58,
+      "eval_dir": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\runs\\eval\\YOLO11n",
+      "epochs": 6,
+      "training_seconds": 397.0,
+      "pretrained_weights": "yolo11n.pt"
+    },
+    {
+      "model_label": "YOLOv8n",
+      "weights_path": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\runs\\fire_smoke\\yolov8n_fire_smoke\\weights\\best.pt",
+      "imgsz": 320,
+      "precision": 0.3716,
+      "recall": 0.3204,
+      "f1": 0.3441,
+      "map50": 0.1719,
+      "map50_95": 0.0906,
+      "per_class": {
+        "fire": {
+          "precision": 0.5663,
+          "recall": 0.2771,
+          "f1": 0.3721,
+          "map50": 0.2344,
+          "map50_95": 0.1317
+        },
+        "smoke": {
+          "precision": 0.1769,
+          "recall": 0.3636,
+          "f1": 0.238,
+          "map50": 0.1094,
+          "map50_95": 0.0495
+        }
+      },
+      "avg_inference_ms": 54.24,
+      "fps": 18.44,
+      "eval_dir": "C:\\Users\\786\\Desktop\\Fire_and_Smoke_intelligence\\runs\\eval\\YOLOv8n",
+      "epochs": 6,
+      "training_seconds": 346.71,
+      "pretrained_weights": "yolov8n.pt"
+    }
+  ]
+}
