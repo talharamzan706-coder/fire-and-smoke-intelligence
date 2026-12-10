@@ -28,9 +28,13 @@ def _wait_for_server(url: str, timeout: float = 45.0) -> None:
 
 def _wait_streamlit_idle(page, extra_wait: float = 2.0) -> None:
     page.wait_for_load_state("networkidle")
+    try:
+        page.wait_for_selector("h1", timeout=45000)
+    except Exception:
+        pass
     for sel in ('[data-testid="stStatusWidget"]', 'button:has-text("Stop")'):
         try:
-            page.wait_for_selector(sel, state="detached", timeout=25000)
+            page.wait_for_selector(sel, state="detached", timeout=45000)
         except Exception:
             pass
     time.sleep(extra_wait)
